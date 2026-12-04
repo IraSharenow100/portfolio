@@ -1,0 +1,514 @@
+---
+title: "How El Cerrito voters used their two City Council votes"
+subtitle: "November 3, 2026 City Council election: an analysis of the certified ballot-level results"
+author: "Ira Sharenow"
+date: "December 4, 2026"
+resources:
+  - files/How_El_Cerrito_voters_used_their_two_City_Council_votes.docx
+---
+
+[Download this report as a Word document](files/How_El_Cerrito_voters_used_their_two_City_Council_votes.docx)
+
+*Disclosure: I was the chief data analyst for Two Votes for Change, the
+combined campaign of Kimberly White and Wally Nowinski, and for the No
+on C campaign.*
+
+## Executive summary
+
+I analyzed the official certified ballot-level results for El Cerrito's
+November 3, 2026 City Council race, in which voters could choose two of
+six candidates. I expected Kimberly White to win one of the two seats.
+That left the second seat to decide whether the council's "insiders" or
+"outsiders" held a majority, so the race came down to Carolyn Wysinger
+(insider) against Wally Nowinski (outsider). The main findings:
+
+- **Wysinger won the race for second place by 597 votes.** White 5,299;
+  Wysinger 4,967; Nowinski 4,370; Quinto 3,659; Jawili 3,110; Lanning
+  1,527.
+
+- **The San Pablo Avenue (SPA) precincts decided it.** ELCR101, ELCR104
+  and ELCR107 gave Wysinger 694 more votes than Nowinski. The other six
+  precincts combined favored Nowinski by 97.
+
+- **Apartments are concentrated in two of those precincts.** A rough
+  estimate from the voter file puts 50% of ELCR104 voters and 42% of
+  ELCR107 voters at apartment or unit addresses, against 14% citywide.
+  ELCR101 is at 8%.
+
+- **Measure C shows the same geography.** ELCR104 and ELCR107 had the
+  highest Measure C Yes shares and the lowest turnout. Across the nine
+  precincts, the Measure C Yes share tracks Wysinger's margin over
+  Nowinski closely (correlation 0.88).
+
+- **Three pairings shaped the vote.** White + Nowinski (31.9% of
+  two-candidate ballots), Wysinger + Quinto (21.3%) and Wysinger +
+  Jawili (12.5%) made up two-thirds of them. No other pair reached 5%.
+
+- **Jawili's voters paired mostly with Wysinger:** 48.1% of Jawili's
+  two-candidate ballots included Wysinger, against 14.1% for Quinto.
+  These pairings account for 961 of Wysinger's 1,308-vote lead over
+  Quinto.
+
+These are descriptive counts. They show how ballots were marked and
+where, not why.
+
+## Background: the race as I saw it
+
+This section is my own account as a participant in and close observer of
+El Cerrito politics. The data files do not cover it.
+
+**The stakes.** Three council members were not up for election. I
+consider Rebecca Saltzman and Lisa Motoyama "insiders" and William
+Ktsanes an "outsider." It was apparent to me during the race that
+Kimberly White, an outsider, would win. That left the second seat to
+decide the majority: Carolyn Wysinger (insider) against Wally Nowinski
+(outsider). The insiders were trying to get Wysinger to finish ahead of
+Nowinski.
+
+**The other candidates.** Carolyn Wysinger was Gabe Quinto's protégé,
+and they shared some mailers. MJ Jawili did poorly in the debates and
+was underfunded. Jawili and Wysinger campaigned together, and Saltzman
+ran a grassroots campaign for Jawili that often included Wysinger. I
+believed Jawili's candidacy mainly helped Wysinger, and that Jawili drew
+endorsements and votes that would otherwise have gone to Quinto. Forrest
+Lanning had no campaign committee, and I expected Lanning to finish
+last.
+
+**My expectations about voters.** I expected many voters who pay less
+attention to local politics to choose the standard endorsed candidates,
+incumbents Wysinger and Quinto. I also expected the SPA precincts, which
+border San Pablo Avenue, to favor Wysinger over Nowinski and White. I
+believe many residents there are renters who follow local politics less
+closely, and Measure C showed the same pattern. I include ELCR101 with
+ELCR104 and ELCR107 because it also borders San Pablo Avenue.
+
+## Finding 1: The race for second place
+
+![](images/council-votes-2026/c_gap.png){width="90%" fig-align="center" fig-alt="Wysinger minus Nowinski votes by precinct"}
+
+Source: certified cast vote record; my calculations.
+
+Wysinger finished 597 votes ahead of Nowinski. The three SPA precincts
+gave Wysinger a 694-vote edge: ELCR107 +283, ELCR104 +269 and ELCR101
++142. The other six precincts favored Nowinski by 97. In the SPA
+precincts Wysinger also outpolled White, by 319 votes, although White
+led Wysinger by 332 citywide.
+
+Every ballot that marks one of the two candidates but not the other adds
+to the gap. Sorting those ballots by the other candidate marked shows
+where the citywide gap came from:
+
+| **Other candidate on the ballot** | **Wysinger, not Nowinski** | **Nowinski, not Wysinger** | **Net for Wysinger** |
+|-----------------------------------|----------------------------|----------------------------|----------------------|
+| White                             | 537                        | 3,473                      | −2,936               |
+| Quinto                            | 2,314                      | 152                        | +2,162               |
+| Jawili                            | 1,359                      | 208                        | +1,151               |
+| Lanning                           | 287                        | 223                        | +64                  |
+| None (one candidate marked)       | 241                        | 85                         | +156                 |
+| **Total**                         | **4,738**                  | **4,141**                  | **+597**             |
+
+Source: certified cast vote record; my calculations.
+
+Nowinski's large edge on ballots that also marked White was outweighed
+by Wysinger's edges on ballots that marked Quinto or Jawili. Of the
+5,299 ballots that marked White, 1,826 did not mark Nowinski; 537 of
+those marked Wysinger. The White–Nowinski pairing held more firmly on
+Nowinski's side: 81.1% of Nowinski's two-candidate ballots included
+White, but 68.0% of White's included Nowinski.
+
+## Finding 2: Three pairings shaped the vote
+
+![](images/council-votes-2026/c_pairs.png){width="90%" fig-align="center" fig-alt="Most common candidate pairs"}
+
+Source: certified cast vote record; my calculations.
+
+Most voters used both votes: 82.5% of ballots marked two candidates,
+8.9% one and 8.7% none. Three of the 15 possible pairs made up 65.7% of
+two-candidate ballots, and no other pair reached 5%.
+
+The pairs follow the campaigns. White and Nowinski ran as a team, and
+Wysinger campaigned with both Quinto and Jawili. Ballots that crossed
+between the two camps were rare: Wysinger + Nowinski appeared on 229
+ballots (2.1%), Jawili + Nowinski on 208 (1.9%) and Nowinski + Quinto on
+152 (1.4%).
+
+## Finding 3: Jawili, Wysinger and Quinto
+
+Wysinger finished 1,308 votes ahead of Quinto. Most of that lead came
+from ballots that paired Jawili with Wysinger rather than with Quinto:
+
+| **Other candidate on the ballot** | **Wysinger, not Quinto** | **Quinto, not Wysinger** | **Net for Wysinger** |
+|-----------------------------------|--------------------------|--------------------------|----------------------|
+| Jawili                            | 1,359                    | 398                      | +961                 |
+| Lanning                           | 287                      | 150                      | +137                 |
+| White                             | 537                      | 404                      | +133                 |
+| Nowinski                          | 229                      | 152                      | +77                  |
+| None (one candidate marked)       | 241                      | 241                      | 0                    |
+| **Total**                         | **2,653**                | **1,345**                | **+1,308**           |
+
+Source: certified cast vote record; my calculations.
+
+Jawili + Quinto appeared on 398 ballots, against 1,359 for Wysinger +
+Jawili. The tie between Wysinger and Quinto was also uneven: 67.7% of
+Quinto's two-candidate ballots included Wysinger, but 49.0% of
+Wysinger's included Quinto, with another 28.8% including Jawili.
+
+## Finding 4: The SPA precincts
+
+![](images/council-votes-2026/c_dumb.png){width="90%" fig-align="center" fig-alt="Precinct comparison of top pairs"}
+
+Source: certified cast vote record; my calculations.
+
+White + Nowinski was the top pair in six precincts, including ELCR101.
+Wysinger + Quinto led in ELCR104, ELCR107 and ELCR102, which has only 53
+ballots and is too small to compare reliably.
+
+| **Measure**                     | **ELCR101** | **ELCR104** | **ELCR107** | **SPA combined** | **Other 6 combined** |
+|---------------------------------|-------------|-------------|-------------|------------------|----------------------|
+| Ballots with readable marks     | 1,648       | 1,220       | 1,597       | 4,465            | 8,729                |
+| Two candidates marked           | 82.0%       | 75.8%       | 78.2%       | 78.9%            | 84.3%                |
+| Ballots marking White           | 39.0%       | 28.1%       | 33.9%       | 34.2%            | 43.2%                |
+| Ballots marking Nowinski        | 29.8%       | 21.0%       | 25.3%       | 25.8%            | 36.9%                |
+| Ballots marking Wysinger        | 38.4%       | 43.0%       | 43.0%       | 41.3%            | 35.8%                |
+| Ballots marking Quinto          | 26.2%       | 30.6%       | 29.1%       | 28.4%            | 27.4%                |
+| Ballots marking Jawili          | 26.7%       | 28.9%       | 24.5%       | 26.5%            | 22.1%                |
+| White + Nowinski\*              | 30.2%       | 18.7%       | 22.9%       | 24.6%            | 35.4%                |
+| Wysinger + Quinto\*             | 19.5%       | 25.7%       | 24.5%       | 22.9%            | 20.5%                |
+| Wysinger + Jawili\*             | 15.2%       | 15.6%       | 13.1%       | 14.6%            | 11.5%                |
+| Wysinger minus Nowinski (votes) | +142        | +269        | +283        | +694             | −97                  |
+| Voters at unit addresses\*\*    | 8.4%        | 50.1%       | 41.5%       | 32.4%            | 3.9%                 |
+| Measure C Yes                   | 30.3%       | 43.3%       | 41.0%       | 37.3%            | 27.1%                |
+| Measure C turnout               | 62.9%       | 50.2%       | 53.2%       | 55.8%            | 66.8%                |
+
+\* Share of two-candidate ballots. \*\* Share of registered voters with
+El Cerrito street addresses (Finding 5). Other rows: share of ballots
+with readable marks. Sources: certified cast vote record, Measure C
+results and registrar voter file; my calculations. Counts are in
+Appendix C.
+
+ELCR104 and ELCR107 stand apart on almost every measure: fewer
+two-candidate ballots, much less support for White, Nowinski and their
+pairing, and more for Wysinger. ELCR101 is in between. Wysinger led
+Nowinski there by 142 votes, but its two-candidate share, White +
+Nowinski share, apartment share and Measure C results are close to the
+rest of the city.
+
+## Finding 5: Where the apartments are
+
+![](images/council-votes-2026/c_apt.png){width="90%" fig-align="center" fig-alt="Share of voters at unit addresses by precinct"}
+
+Source: registrar voter file (precinct counts only); my calculations.
+Method in Appendix B.
+
+As a back-of-the-envelope estimate, I counted registered voters whose
+mailing address includes an apartment or unit number. Of voters with El
+Cerrito street addresses, 50.1% in ELCR104 and 41.5% in ELCR107 list a
+unit number, against 14.3% citywide. Together these two precincts hold
+three-quarters (75.3%) of all voters at unit addresses, and 53 of the 78
+addresses with five or more units.
+
+My own expectation was that ELCR101 also had many apartments. This
+estimate does not support that: ELCR101 is at 8.4%, close to ELCR105
+(7.5%) and below ELCR108 (12.3%), where Nowinski led.
+
+Across all nine precincts, the unit-address share tracks Wysinger's
+margin over Nowinski closely (correlation 0.90). Among the five other
+large precincts, the link is weak (0.33). So the apartment pattern runs
+mainly through ELCR104 and ELCR107. Unit addresses include condos, and
+the estimate cannot tell renters from owners.
+
+## Finding 6: Measure C shows the same geography
+
+![](images/council-votes-2026/c_mc.png){width="90%" fig-align="center" fig-alt="Measure C Yes share and Wysinger margin by precinct"}
+
+Sources: certified Measure C precinct results and cast vote record; my
+calculations. Precinct figures in Appendix C.
+
+**What Measure C was.** Measure C was a citizen-initiated parcel tax on
+the June 2, 2026 special municipal election ballot. It would have paid
+to plan, build and furnish a new El Cerrito library, plus the City's
+library operating costs for ten years after construction. The tax would
+have been up to \$0.17 per square foot of building space (or \$100 per
+vacant parcel) a year for 30 years. It needed a simple majority and
+failed, 30.4% Yes to 69.6% No.
+
+ELCR104 and ELCR107 had the two highest Measure C Yes shares, 43.3% and
+41.0%, against 30.4% citywide, and the two lowest turnouts, 50.2% and
+53.2%, against 62.8%. ELCR101 was close to the city on both (30.3% Yes,
+62.9% turnout).
+
+Across all nine precincts, the Measure C Yes share and Wysinger's margin
+over Nowinski move together closely (correlation 0.88). Unlike the
+apartment share, the link holds among the five other large precincts too
+(0.78). The unit-address share and the Measure C Yes share are
+themselves closely related (0.88). These are comparisons of places
+across two elections. They do not show that the same people voted Yes on
+Measure C and for Wysinger.
+
+## My expectations and what the data shows
+
+The data can check what happened and where. It cannot show campaign
+intent, what voters saw, or why they chose as they did.
+
+| **My view or expectation**                                            | **What the data shows**                                                                                                                  | **Verdict**                                                                                      |
+|-----------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
+| White would win                                                       | White finished first, 332 votes ahead of Wysinger.                                                                                       | Consistent                                                                                       |
+| Lanning would finish last                                             | Lanning finished last with 1,527 votes.                                                                                                  | Consistent                                                                                       |
+| The race for second, Wysinger vs Nowinski, would decide the majority  | Wysinger finished second by 597 votes; the SPA precincts gave Wysinger a 694-vote edge.                                                  | Result consistent; the majority question rests on my account of the council                      |
+| The insiders were trying to put Wysinger ahead of Nowinski            | The data shows the result, not the aim.                                                                                                  | Cannot be tested with ballot data                                                                |
+| Jawili mainly helped Wysinger and drew votes from Quinto              | 48.1% of Jawili's two-candidate ballots included Wysinger and 14.1% Quinto; 961 of Wysinger's lead over Quinto came from these pairings. | Consistent; the data cannot show how Jawili's voters would have voted without Jawili in the race |
+| Many voters would choose the endorsed incumbents, Wysinger and Quinto | Wysinger + Quinto was the second most common pair: 2,314 ballots (21.3%).                                                                | Partly; endorsements and voter attention are not in the data                                     |
+| The SPA precincts would favor Wysinger over Nowinski and White        | Wysinger led Nowinski by 694 and White by 319 in the three SPA precincts combined.                                                       | Consistent                                                                                       |
+| Many SPA residents are renters                                        | Unit addresses are concentrated in ELCR104 and ELCR107 (50% and 42%), not ELCR101 (8%).                                                  | Consistent for ELCR104 and ELCR107, not for ELCR101; renting is not in the data                  |
+| SPA voters follow local politics less closely; Measure C aligns       | ELCR104 and ELCR107 had the highest Measure C Yes shares and lowest turnout.                                                             | Measure C pattern consistent; voter attention is not in the data                                 |
+
+## Appendix A: Precinct maps
+
+Two maps of El Cerrito's precincts. The SPA precincts, ELCR101, ELCR104
+and ELCR107, are on the city's west side. Both maps also show precincts
+ELCR801 and ELCR901, which do not appear in the November 3, 2026 council
+results. Neither map labels ELCR802, which this report combines with
+ELCR106.
+
+:::: {layout-ncol=2}
+![Map 1](images/council-votes-2026/precinct_map_1.jpg){fig-alt="El Cerrito precinct map 1"}
+
+![Map 2](images/council-votes-2026/precinct_map_2.jpg){fig-alt="El Cerrito precinct map 2"}
+::::
+
+Map 1 (left) and Map 2 (right). Source: precinct maps from my research
+files.
+
+## Appendix B: Data and methods
+
+### Data
+
+**Council race.** The data are the official certified results from the
+Contra Costa County Registrar of Voters: the cast vote record (one row
+per ballot) and the Statement of Votes Cast, as compiled in my
+spreadsheet. The file holds 13,196 ballots cast. Two of them, from
+precinct ELCR802, have their marks masked in the source to protect voter
+privacy, leaving 13,194 ballots with readable marks (12,297 by mail, 897
+in person). Every candidate, pair and number-of-votes figure uses
+readable ballots only. The masked ballots are not treated as blank, and
+their marks are not estimated. They cannot change the order of finish:
+the smallest gap between candidates next to each other in the order is
+332 votes.
+
+**Precinct merge.** Because ELCR802 has only two ballots, I chose to
+report it together with ELCR106, labeled "ELCR106 (includes ELCR802)."
+The combined precinct has 2,202 ballots cast and 2,200 with readable
+marks. This is my reporting choice, not a feature of the source data.
+
+**Measure C.** Certified precinct results from the June 2, 2026 special
+municipal election (Appendix C). ELCR802 cast no Measure C ballots and
+is included with ELCR106; ELCR801 had no voters or ballots.
+
+**Voter file.** A registrar voter file I supplied, with 17,950
+registered voters and their precincts and mailing addresses. Only
+precinct-level counts were kept; no names or addresses appear in this
+report. The file's date is not stated in it; its ballot dates fall in
+spring 2026.
+
+### Method
+
+**Head-to-head breakdown.** For candidates A and B, each row counts
+ballots that mark A and another candidate, minus ballots that mark B and
+that same candidate; the last row uses single-candidate ballots. The
+rows add up exactly to A's votes minus B's votes.
+
+**Apartment estimate.** A voter counts as at a unit address if the
+mailing address starts with a house number and has an apartment, unit,
+suite or \# designator, or ends in a number. Voters with mailing
+addresses outside El Cerrito (595) and PO boxes or other formats (80)
+are left out of the shares. "Addresses with five or more units" counts
+street addresses with at least five different unit numbers among
+registered voters. Limits: mailing address can differ from residence;
+condos also have unit numbers; and the count covers registered voters,
+not households.
+
+**Correlations.** Pearson correlations across precincts, using
+Wysinger's margin over Nowinski as a share of each precinct's readable
+ballots. With nine precincts, one or two precincts can move them
+noticeably; "five other large precincts" are ELCR103, 105, 106 (includes
+ELCR802), 108 and 109.
+
+### Validation
+
+- Recount: every count was recounted from the 13,194 readable ballot
+  rows twice, with spreadsheet formulas and separately in Python, and
+  the two agree.
+
+- Tie-out: for each candidate, single-candidate ballots plus votes on
+  two-candidate ballots equal total votes.
+
+- Reconciliation: in all nine reported precincts, including ELCR106
+  (includes ELCR802), every candidate's votes and the ballots cast match
+  the certified Statement of Votes Cast.
+
+- Head-to-head: each breakdown adds up to the difference in total votes.
+
+- Measure C: the nine precinct rows sum exactly to the city total.
+
+- Voter file: address types add up to the 17,950 registered voters in
+  every precinct. A second proxy, the share of voters at street
+  addresses with six or more registered voters, gives the same ranking
+  at the top (ELCR107 39%, ELCR104 34%) and puts ELCR101 at 9%.
+
+### Based on my knowledge, not shown in the data files
+
+- That the council and Measure C data are the official certified results
+  from the Contra Costa County Registrar of Voters, and that the voter
+  file comes from the registrar. My compiled files name the source files
+  but do not themselves state certification.
+
+- My account of the race: my campaign role; which council members were
+  not up for election and how I classify them; candidate relationships,
+  debates, funding, committees and endorsements; and the insiders' aims.
+
+- Which precincts border San Pablo Avenue, and which residents rent. The
+  maps in Appendix A place ELCR101, ELCR104 and ELCR107 on the city's
+  west side but do not show housing.
+
+**Scope.** These are descriptive counts. Precinct figures describe
+groups of ballots and voters, not individuals. No significance tests
+were run.
+
+## Appendix C: Supporting tables
+
+### Partners and single-candidate ballots
+
+For five candidates, one partner accounts for about half or more of
+their two-candidate ballots. For Lanning, no single partner reaches a
+third.
+
+| **Candidate** | **Two-candidate ballots** | **Most common partner** | **Second partner** | **Single-candidate ballots (% of votes)** |
+|---------------|---------------------------|-------------------------|--------------------|-------------------------------------------|
+| Nowinski      | 4,285                     | White, 81.1%            | Wysinger, 5.3%     | 85 (1.9%)                                 |
+| White         | 5,104                     | Nowinski, 68.0%         | Wysinger, 10.5%    | 195 (3.7%)                                |
+| Quinto        | 3,418                     | Wysinger, 67.7%         | White, 11.8%       | 241 (6.6%)                                |
+| Wysinger      | 4,726                     | Quinto, 49.0%           | Jawili, 28.8%      | 241 (4.9%)                                |
+| Jawili        | 2,828                     | Wysinger, 48.1%         | Lanning, 16.2%     | 282 (9.1%)                                |
+| Lanning       | 1,401                     | Jawili, 32.6%           | Wysinger, 20.5%    | 126 (8.3%)                                |
+
+Source: certified cast vote record; my calculations. Partner share =
+pair ballots ÷ the candidate's two-candidate ballots. Jawili + Quinto:
+398 ÷ 2,828 = 14.1%.
+
+In-person ballots marked two candidates less often than mail ballots:
+74.5% of 897 in person, compared with 83.1% of 12,297 by mail.
+
+### All 15 pairs
+
+| **Pair**            | **Ballots** | **Share of two-candidate ballots** |
+|---------------------|-------------|------------------------------------|
+| White + Nowinski    | 3,473       | 31.9%                              |
+| Wysinger + Quinto   | 2,314       | 21.3%                              |
+| Wysinger + Jawili   | 1,359       | 12.5%                              |
+| White + Wysinger    | 537         | 4.9%                               |
+| Jawili + Lanning    | 457         | 4.2%                               |
+| White + Jawili      | 406         | 3.7%                               |
+| White + Quinto      | 404         | 3.7%                               |
+| Jawili + Quinto     | 398         | 3.7%                               |
+| Wysinger + Lanning  | 287         | 2.6%                               |
+| White + Lanning     | 284         | 2.6%                               |
+| Wysinger + Nowinski | 229         | 2.1%                               |
+| Lanning + Nowinski  | 223         | 2.0%                               |
+| Jawili + Nowinski   | 208         | 1.9%                               |
+| Nowinski + Quinto   | 152         | 1.4%                               |
+| Lanning + Quinto    | 150         | 1.4%                               |
+| **Total**           | **10,881**  | **100.0%**                         |
+
+Source: certified cast vote record; my calculations.
+
+### Precinct detail
+
+| **Precinct**            | **Wysinger − Nowinski** | **Unit-address share** | **Measure C Yes** | **Measure C turnout** |
+|-------------------------|-------------------------|------------------------|-------------------|-----------------------|
+| ELCR101 (SPA)           | +142                    | 8.4%                   | 30.3%             | 62.9%                 |
+| ELCR102                 | 0                       | 1.5%                   | 17.9%             | 60.9%                 |
+| ELCR103                 | +49                     | 0.9%                   | 31.8%             | 71.5%                 |
+| ELCR104 (SPA)           | +269                    | 50.1%                  | 43.3%             | 50.2%                 |
+| ELCR105                 | +74                     | 7.5%                   | 28.8%             | 62.1%                 |
+| ELCR106 (incl. ELCR802) | −98                     | 0.3%                   | 22.4%             | 67.9%                 |
+| ELCR107 (SPA)           | +283                    | 41.5%                  | 41.0%             | 53.2%                 |
+| ELCR108                 | −20                     | 12.3%                  | 27.3%             | 64.7%                 |
+| ELCR109                 | −102                    | 0.9%                   | 25.1%             | 68.1%                 |
+| **City**                | **+597**                | **14.3%**              | **30.4%**         | **62.8%**             |
+
+Sources: certified cast vote record and Measure C results; registrar
+voter file; my calculations.
+
+### Measure C by precinct
+
+| **Precinct**            | **Yes**   | **No**    | **Votes cast** | **Under-votes** | **Over-votes** | **Ballots cast** | **Registered** |
+|-------------------------|-----------|-----------|----------------|-----------------|----------------|------------------|----------------|
+| ELCR101                 | 419       | 962       | 1,381          | 45              | 1              | 1,427            | 2,268          |
+| ELCR102                 | 7         | 32        | 39             | 3               | 0              | 42               | 69             |
+| ELCR103                 | 548       | 1,176     | 1,724          | 74              | 0              | 1,798            | 2,516          |
+| ELCR104                 | 376       | 492       | 868            | 53              | 0              | 921              | 1,833          |
+| ELCR105                 | 507       | 1,256     | 1,763          | 80              | 0              | 1,843            | 2,966          |
+| ELCR106 (incl. ELCR802) | 413       | 1,433     | 1,846          | 82              | 0              | 1,928            | 2,839          |
+| ELCR107                 | 494       | 710       | 1,204          | 67              | 0              | 1,271            | 2,389          |
+| ELCR108                 | 242       | 646       | 888            | 27              | 0              | 915              | 1,415          |
+| ELCR109                 | 258       | 768       | 1,026          | 39              | 0              | 1,065            | 1,564          |
+| **City**                | **3,264** | **7,475** | **10,739**     | **470**         | **1**          | **11,210**       | **17,859**     |
+
+Source: certified Measure C precinct results. ELCR802 (no ballots) is
+included with ELCR106; ELCR801 had no voters or ballots.
+
+### SPA and other precincts: counts behind the shares
+
+| **Count**                 | **ELCR101**       | **ELCR104**     | **ELCR107**       | **SPA combined**  | **Other 6 combined** |
+|---------------------------|-------------------|-----------------|-------------------|-------------------|----------------------|
+| Ballots marking 0 / 1 / 2 | 146 / 151 / 1,351 | 123 / 172 / 925 | 151 / 197 / 1,249 | 420 / 520 / 3,525 | 723 / 650 / 7,356    |
+| White                     | 642               | 343             | 541               | 1,526             | 3,773                |
+| Wysinger                  | 633               | 525             | 687               | 1,845             | 3,122                |
+| Nowinski                  | 491               | 256             | 404               | 1,151             | 3,219                |
+| Quinto                    | 432               | 373             | 464               | 1,269             | 2,390                |
+| Jawili                    | 440               | 353             | 392               | 1,185             | 1,925                |
+| Lanning                   | 215               | 172             | 207               | 594               | 933                  |
+| White + Nowinski          | 408               | 173             | 286               | 867               | 2,606                |
+| Wysinger + Quinto         | 264               | 238             | 306               | 808               | 1,506                |
+| Wysinger + Jawili         | 206               | 144             | 164               | 514               | 845                  |
+
+Source: certified cast vote record; my calculations. Other 6 = ELCR102,
+103, 105, ELCR106 (includes ELCR802), 108 and 109.
+
+## Appendix D: Calculations
+
+- Head-to-head: 597 = −2,936 + 2,162 + 1,151 + 64 + 156; 1,308 = 961 +
+  137 + 133 + 77 + 0.
+
+- SPA edge for Wysinger over Nowinski: 142 + 269 + 283 = 694; other six:
+  597 − 694 = −97. Wysinger over White in the SPA precincts: 182 + 146 −
+  9 = 319.
+
+- White ballots without Nowinski: 5,299 − 3,473 = 1,826; of these, 537
+  marked Wysinger.
+
+- Top three pairs: (3,473 + 2,314 + 1,359) ÷ 10,881 = 65.7%.
+
+- Partner shares: pair ballots ÷ the candidate's two-candidate ballots
+  (for example, 1,359 ÷ 2,828 = 48.1%; 2,314 ÷ 3,418 = 67.7%).
+
+- Unit-address share: unit-address voters ÷ (unit-address + no-unit
+  voters); city 2,471 ÷ 17,275 = 14.3%. ELCR104 + ELCR107: (899 + 961) ÷
+  2,471 = 75.3%.
+
+- Measure C: Yes share = Yes ÷ (Yes + No), city 3,264 ÷ 10,739 = 30.4%;
+  turnout = ballots cast ÷ registered, city 11,210 ÷ 17,859 = 62.8%; SPA
+  (419 + 376 + 494) ÷ (1,381 + 868 + 1,204) = 37.3%.
+
+- Smallest gap in the order of finish: White − Wysinger = 332.
+
+## Sources
+
+Official certified results from the Contra Costa County Registrar of
+Voters for the November 3, 2026 City Council race (cast vote record and
+Statement of Votes Cast) and for Measure C; a registrar voter file;
+precinct maps from my research files; my portfolio page on Measure C
+([Measure C](../library/measure-c.qmd)), for the
+description of the measure; and my own knowledge of the campaign. Python
+and spreadsheet formulas were used to calculate the figures and draw the
+charts.

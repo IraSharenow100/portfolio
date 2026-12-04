@@ -2,7 +2,7 @@
 title: "El Cerrito Elections"
 ---
 
-A voter service page: official candidate statements and information, reported without commentary.
+Official candidate statements and campaign finance information, reported without commentary, and my analysis of the November 3, 2026 City Council results.
 
 ![](images/candidates-2026.png){width="90%" fig-align="center"}
 
@@ -10,7 +10,8 @@ A voter service page: official candidate statements and information, reported wi
 
 - **[November 2026 City Council Candidates](candidates-2026.qmd)** — official statements from all six candidates, transcribed from filings with the City Clerk
 - **[November 2026 City Council Campaign Contributions](campaign-finance-2026.qmd)** — total contributions received and total El Cerrito contributions received, as reported in candidate campaign finance filings, with the dates covered
+- **[How El Cerrito Voters Used Their Two City Council Votes](council-votes-2026.qmd)** — my analysis of the certified ballot-level results for the November 3, 2026 City Council race: which candidates voters paired, and how the San Pablo Avenue precincts decided the race for second place
 
 ::: {.source-note}
-This section reports candidate-submitted material as filed. It does not offer opinions, endorsements, or comparisons.
+The candidate and campaign contribution pages report candidate-submitted material as filed. They do not offer opinions, endorsements, or comparisons. The voting analysis is my own work and includes a disclosure of my campaign role.
 :::
