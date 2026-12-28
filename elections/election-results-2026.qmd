@@ -6,6 +6,7 @@ date: "December 28, 2026"
 toc: true
 resources:
   - files/El_Cerrito_Council_Ballot_Analysis_Public.xlsx
+  - files/El_Cerrito_Election_Power_BI.pdf
 ---
 
 *Disclosure: I was the chief data analyst for Two Votes for Change, the combined campaign of Kimberly White and Wally Nowinski, and for the No on C campaign. This page reports vote counts from official records, without opinion.*
@@ -22,6 +23,7 @@ This page collects official 2026 election results that matter to El Cerrito vote
 ## Dashboard, report and workbook
 
 - **Interactive dashboard:** [El Cerrito November 2026 Election, on Tableau Public](https://public.tableau.com/app/profile/ira.sharenow1281/viz/ElCerritoNovember2026election/0About)
+- **Power BI report:** [see selected pages](#power-bi-report) or [download all seven pages as a PDF](files/El_Cerrito_Election_Power_BI.pdf)
 - **Written report:** [How El Cerrito Voters Used Their Two City Council Votes](council-votes-2026.qmd)
 - **Excel workbook:** [El Cerrito council ballot analysis](files/El_Cerrito_Council_Ballot_Analysis_Public.xlsx), with citywide, precinct and candidate tables. Ballot-by-ballot records are not included.
 
@@ -150,6 +152,40 @@ The widest gap was on Proposition 39 (voter identification), where Orange County
 | 44 | 83,547 | 351,006 | 171,393 | 924,255 |
 | 45 | 171,059 | 263,030 | 547,163 | 541,880 |
 
+## Power BI report {#power-bi-report}
+
+I built this report in Power BI from the county's cast vote record. It shows how El Cerrito itself voted on the propositions and district measures. These are still images, so the menus and buttons in them do not work. Select an image to see it full size, or [download the full report as a PDF](files/El_Cerrito_Election_Power_BI.pdf).
+
+The report was made with earlier state and county figures, so some of its percentages differ from the certified figures in the tables above by about 0.1 point.
+
+### El Cerrito compared with the county and state
+
+El Cerrito's majority differed from the state's on four propositions. El Cerrito voted Yes on Propositions 4 and 40, which failed statewide, and No on Propositions 38 and 42, which passed.
+
+[![](images/election-results-2026/pbi_measures.png){width="100%" fig-alt="Yes share on each proposition and measure in El Cerrito, Contra Costa County and California"}](images/election-results-2026/pbi_measures.png)
+
+### Propositions and measures by precinct
+
+The lower chart shows Proposition 1. ELCR102 had few ballots, so its percentages are not a reliable comparison.
+
+[![](images/election-results-2026/pbi_precincts.png){width="100%" fig-alt="Table of Yes share by precinct for every proposition and measure, with a bar chart for Proposition 1"}](images/election-results-2026/pbi_precincts.png)
+
+### City Council race
+
+The 13,194 ballots include 1,143 with no council candidate marked. "SPA" means the three precincts along San Pablo Avenue: ELCR101, ELCR104 and ELCR107.
+
+[![](images/election-results-2026/pbi_council.png){width="100%" fig-alt="Council votes by candidate, candidate pairs, share of ballots by precinct, and Wysinger minus Nowinski votes by precinct"}](images/election-results-2026/pbi_council.png)
+
+### How each candidate's voters voted on Propositions 1 to 4
+
+Only these four propositions were on the same ballot card as the council race, so only these can be linked to council votes.
+
+[![](images/election-results-2026/pbi_props_by_candidate.png){width="65%" fig-alt="Yes share on Propositions 1 to 4 among voters who marked each council candidate and each pair of candidates"}](images/election-results-2026/pbi_props_by_candidate.png)
+
+### Council choices of voters who said Yes on Proposition 1
+
+[![](images/election-results-2026/pbi_prop1_yes_voters.png){width="100%" fig-alt="Share of Proposition 1 Yes voters who marked each council candidate and each pair of candidates"}](images/election-results-2026/pbi_prop1_yes_voters.png)
+
 ## How the figures were calculated
 
 - **Yes share** is Yes votes divided by Yes plus No votes. Blank and overvoted ballots are left out.
@@ -160,6 +196,7 @@ The widest gap was on Proposition 39 (voter identification), where Orange County
 
 - **State propositions:** California Secretary of State, [Statement of Vote, November 3, 2026 General Election](https://www.sos.ca.gov/elections/prior-elections/statewide-election-results/general-election-november-3-2026/statement-vote), including the Official Declaration of the Vote Results and State Ballot Measures by County.
 - **City Council:** Contra Costa County Registrar of Voters, certified cast vote record and Statement of Votes Cast, November 3, 2026.
+- **Power BI report:** Contra Costa County Registrar of Voters, cast vote record, November 3, 2026; my counts. State figures in it are unofficial.
 - **Measure C:** Contra Costa County, [June 2, 2026 results by precinct](https://pastresults.contracostavote.gov/contest/5181).
 - **Measure V and Regional Transit Measure, Contra Costa County:** Election Summary Report, "Official Results - Final," printed November 30, 2026.
 - **Regional Transit Measure, five-county result:** Metropolitan Transportation Commission, [District Certifies Approval of Regional Transit Measure](https://mtc.ca.gov/news/district-certifies-approval-regional-transit-measure), December 9, 2026.
