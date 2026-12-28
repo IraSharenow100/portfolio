@@ -1,0 +1,165 @@
+---
+title: "2026 Election Results"
+subtitle: "El Cerrito City Council, local measures, and state propositions"
+author: "Ira Sharenow"
+date: "December 28, 2026"
+toc: true
+resources:
+  - files/El_Cerrito_Council_Ballot_Analysis_Public.xlsx
+---
+
+*Disclosure: I was the chief data analyst for Two Votes for Change, the combined campaign of Kimberly White and Wally Nowinski, and for the No on C campaign. This page reports vote counts from official records, without opinion.*
+
+## Executive summary
+
+This page collects official 2026 election results that matter to El Cerrito voters, and compares Contra Costa County with Orange County and the state.
+
+- **City Council, November 3, 2026:** Kimberly White (5,299 votes) and Carolyn Wysinger (4,967 votes) won the two seats.
+- **Measure C, June 2, 2026:** the El Cerrito library parcel tax failed, 30.39% Yes to 69.61% No.
+- **District measures, November 3, 2026:** the West Contra Costa Unified School District parcel tax (Measure V) and the five-county Regional Transit Measure both passed.
+- **State propositions, November 3, 2026:** California voters approved 7 of 14. Contra Costa County's majority differed from the state's on two, Propositions 4 and 42. Orange County's differed on four, Propositions 5, 41, 43 and 45.
+
+## Dashboard, report and workbook
+
+- **Interactive dashboard:** [El Cerrito November 2026 Election, on Tableau Public](https://public.tableau.com/app/profile/ira.sharenow1281/viz/ElCerritoNovember2026election/0About)
+- **Written report:** [How El Cerrito Voters Used Their Two City Council Votes](council-votes-2026.qmd)
+- **Excel workbook:** [El Cerrito council ballot analysis](files/El_Cerrito_Council_Ballot_Analysis_Public.xlsx), with citywide, precinct and candidate tables. Ballot-by-ballot records are not included.
+
+## El Cerrito City Council, November 3, 2026
+
+Voters could choose up to two of six candidates. The top two won seats.
+
+| Candidate | Votes | Share of ballots | Result |
+|:---|---:|---:|:---|
+| Kimberly White | 5,299 | 40.2% | Elected |
+| Carolyn Wysinger | 4,967 | 37.6% | Elected |
+| Wally Nowinski | 4,370 | 33.1% |  |
+| Gabe Quinto | 3,659 | 27.7% |  |
+| Mary Ann "MJ" Jawili | 3,110 | 23.6% |  |
+| Forrest Lanning | 1,527 | 11.6% |  |
+
+Share of ballots is votes divided by the 13,194 ballots with readable marks. Because each voter had two votes, the shares add up to more than 100%. Two more ballots were cast in precinct ELCR802, but their marks are masked in the source to protect voter privacy. The counts here leave them out, so a candidate's official citywide total can be up to two votes higher. This does not change the order of finish.
+
+### Council votes by precinct
+
+| Precinct | White | Wysinger | Nowinski | Quinto | Jawili | Lanning | Ballots |
+|:---|---:|---:|---:|---:|---:|---:|---:|
+| ELCR101 | 642 | 633 | 491 | 432 | 440 | 215 | 1,648 |
+| ELCR102 | 17 | 15 | 15 | 24 | 9 | 8 | 53 |
+| ELCR103 | 865 | 774 | 725 | 554 | 486 | 168 | 2,020 |
+| ELCR104 | 343 | 525 | 256 | 373 | 353 | 172 | 1,220 |
+| ELCR105 | 878 | 790 | 716 | 630 | 468 | 253 | 2,160 |
+| ELCR106 | 1,003 | 789 | 887 | 633 | 406 | 228 | 2,200 |
+| ELCR107 | 541 | 687 | 404 | 464 | 392 | 207 | 1,597 |
+| ELCR108 | 447 | 366 | 386 | 257 | 257 | 136 | 1,063 |
+| ELCR109 | 563 | 388 | 490 | 292 | 299 | 140 | 1,233 |
+| **El Cerrito total** | **5,299** | **4,967** | **4,370** | **3,659** | **3,110** | **1,527** | **13,194** |
+
+Ballots are those with readable marks. ELCR102 had only 53, so small differences there mean little.
+
+For precinct patterns and candidate pairings, see [How El Cerrito Voters Used Their Two City Council Votes](council-votes-2026.qmd).
+
+## Measure C, June 2, 2026
+
+Measure C was a parcel tax to build and operate a new El Cerrito library. It needed a simple majority.
+
+| Precinct | Yes | No | Yes share | Ballots cast | Registered voters | Turnout |
+|:---|---:|---:|---:|---:|---:|---:|
+| ELCR101 | 419 | 962 | 30.34% | 1,427 | 2,268 | 62.92% |
+| ELCR102 | 7 | 32 | 17.95% | 42 | 69 | 60.87% |
+| ELCR103 | 548 | 1,176 | 31.79% | 1,798 | 2,516 | 71.46% |
+| ELCR104 | 376 | 492 | 43.32% | 921 | 1,833 | 50.25% |
+| ELCR105 | 507 | 1,256 | 28.76% | 1,843 | 2,966 | 62.14% |
+| ELCR106 (includes ELCR802) | 413 | 1,433 | 22.37% | 1,928 | 2,839 | 67.91% |
+| ELCR107 | 494 | 710 | 41.03% | 1,271 | 2,389 | 53.20% |
+| ELCR108 | 242 | 646 | 27.25% | 915 | 1,415 | 64.66% |
+| ELCR109 | 258 | 768 | 25.15% | 1,065 | 1,564 | 68.09% |
+| **El Cerrito total** | **3,264** | **7,475** | **30.39%** | **11,210** | **17,859** | **62.77%** |
+
+ELCR802 had three registered voters and no ballots cast. ELCR801 had no voters and is not shown. ELCR102 had only 42 ballots, so its percentages are not a reliable comparison. For background, see [Measure C](../library/measure-c.qmd).
+
+## District measures that included El Cerrito, November 3, 2026
+
+These totals cover areas larger than El Cerrito. They are not El Cerrito-only results.
+
+| Measure | Votes counted here | Yes | No | Yes share | Needed to pass | Result |
+|:---|:---|---:|---:|---:|:---|:---|
+| Measure V, West Contra Costa Unified School District parcel tax | School district | 62,509 | 20,177 | 75.60% | Two-thirds | Passed |
+| Regional Transit Measure | Contra Costa County only | 243,791 | 179,728 | 57.56% | Majority across five counties | Passed |
+
+The Regional Transit Measure was decided by the combined vote of Alameda, Contra Costa, San Francisco, San Mateo and Santa Clara counties. The Metropolitan Transportation Commission reported 63% support across the five counties.
+
+## State propositions: statewide results, November 3, 2026
+
+| Prop. | Ballot title | Yes | No | Yes share | Result |
+|---:|:---|---:|---:|---:|:---|
+| 1 | Authorizes Bonds for Housing Affordability Programs | 7,918,653 | 5,016,159 | 61.22% | Approved |
+| 2 | Increases State's Rainy Day Fund | 7,924,690 | 4,998,136 | 61.32% | Approved |
+| 3 | Provides Permanent Funding for Schools and Health Care by Extending Existing Tax on High Incomes | 7,939,714 | 5,102,664 | 60.88% | Approved |
+| 4 | Repeals Prohibition Against Public Funding of Election Campaigns | 6,359,196 | 6,403,191 | 49.83% | Rejected |
+| 5 | Changes Recall Election Process for Statewide Officers | 6,515,853 | 6,025,278 | 51.96% | Approved |
+| 37 | Creates Loan Program for Middle-Income Buyers of Qualified New Homes | 8,048,229 | 4,815,025 | 62.57% | Approved |
+| 38 | Authorizes Bonds for Immunology Medical Research | 6,950,843 | 5,942,625 | 53.91% | Approved |
+| 39 | Prohibits Citizens from Voting Unless They Present Government-Issued Identification | 5,176,727 | 7,943,414 | 39.46% | Rejected |
+| 40 | Imposes One-Time Tax on Certain Taxpayers | 6,303,853 | 6,836,153 | 47.97% | Rejected |
+| 41 | Prohibits New State Taxes That Exclude Revenues from State Spending Limit. Requires Audits for New State Special Taxes | 5,770,329 | 7,127,228 | 44.74% | Rejected |
+| 42 | Prohibits New State Personal Property Taxes and Certain Retroactive State Taxes | 6,661,449 | 6,362,092 | 51.15% | Approved |
+| 43 | Limits Voters' Ability to Raise Revenues for Local Government Services | 5,414,007 | 7,393,963 | 42.27% | Rejected |
+| 44 | Requires Community Health Clinics Spend 90% of Revenue on Program Services | 2,300,033 | 10,482,589 | 17.99% | Rejected |
+| 45 | Modifies Environmental Review for Certain Projects | 5,545,780 | 7,200,393 | 43.51% | Rejected |
+
+## State propositions: Contra Costa and Orange counties compared
+
+The table shows the Yes share in each place. The last column is Contra Costa County minus Orange County, in percentage points.
+
+| Prop. | California | Contra Costa County | Orange County | Difference (points) |
+|---:|---:|---:|---:|---:|
+| 1 | 61.22% | 63.57% | 53.78% | +9.78 |
+| 2 | 61.32% | 65.42% | 54.47% | +10.95 |
+| 3 | 60.88% | 64.27% | 51.53% | +12.74 |
+| 4 | 49.83% | 52.86% | 43.22% | +9.64 |
+| 5 | 51.96% | 53.84% | 45.84% | +8.00 |
+| 37 | 62.57% | 65.72% | 57.61% | +8.11 |
+| 38 | 53.91% | 55.04% | 54.74% | +0.30 |
+| 39 | 39.46% | 33.57% | 49.59% | −16.03 |
+| 40 | 47.97% | 47.92% | 41.95% | +5.97 |
+| 41 | 44.74% | 41.38% | 53.84% | −12.46 |
+| 42 | 51.15% | 49.22% | 58.83% | −9.60 |
+| 43 | 42.27% | 38.58% | 50.70% | −12.12 |
+| 44 | 17.99% | 19.23% | 15.64% | +3.58 |
+| 45 | 43.51% | 39.41% | 50.24% | −10.84 |
+
+The widest gap was on Proposition 39 (voter identification), where Orange County's Yes share was 16.03 points higher. The narrowest was on Proposition 38 (immunology research bonds), at 0.30 points.
+
+### Vote counts by county
+
+| Prop. | Contra Costa Yes | Contra Costa No | Orange Yes | Orange No |
+|---:|---:|---:|---:|---:|
+| 1 | 277,192 | 158,881 | 598,931 | 514,657 |
+| 2 | 285,422 | 150,863 | 608,922 | 508,896 |
+| 3 | 282,338 | 156,975 | 579,246 | 544,803 |
+| 4 | 227,840 | 203,151 | 477,344 | 627,057 |
+| 5 | 229,279 | 196,559 | 496,150 | 586,251 |
+| 37 | 286,884 | 149,630 | 641,313 | 471,796 |
+| 38 | 240,587 | 196,549 | 611,246 | 505,394 |
+| 39 | 149,168 | 295,225 | 563,912 | 573,174 |
+| 40 | 212,301 | 230,746 | 476,292 | 659,033 |
+| 41 | 179,518 | 254,332 | 602,684 | 516,686 |
+| 42 | 216,184 | 223,005 | 664,696 | 465,256 |
+| 43 | 167,181 | 266,140 | 557,258 | 541,854 |
+| 44 | 83,547 | 351,006 | 171,393 | 924,255 |
+| 45 | 171,059 | 263,030 | 547,163 | 541,880 |
+
+## How the figures were calculated
+
+- **Yes share** is Yes votes divided by Yes plus No votes. Blank and overvoted ballots are left out.
+- **Turnout** is ballots cast divided by registered voters.
+- All Contra Costa and Orange county proposition counts were checked against the Secretary of State's certified county-by-county statement, and all matched.
+
+## Sources
+
+- **State propositions:** California Secretary of State, [Statement of Vote, November 3, 2026 General Election](https://www.sos.ca.gov/elections/prior-elections/statewide-election-results/general-election-november-3-2026/statement-vote), including the Official Declaration of the Vote Results and State Ballot Measures by County.
+- **City Council:** Contra Costa County Registrar of Voters, certified cast vote record and Statement of Votes Cast, November 3, 2026.
+- **Measure C:** Contra Costa County, [June 2, 2026 results by precinct](https://pastresults.contracostavote.gov/contest/5181).
+- **Measure V and Regional Transit Measure, Contra Costa County:** Election Summary Report, "Official Results - Final," printed November 30, 2026.
+- **Regional Transit Measure, five-county result:** Metropolitan Transportation Commission, [District Certifies Approval of Regional Transit Measure](https://mtc.ca.gov/news/district-certifies-approval-regional-transit-measure), December 9, 2026.

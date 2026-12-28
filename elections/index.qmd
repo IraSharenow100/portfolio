@@ -10,6 +10,7 @@ Official candidate statements and campaign finance information, reported without
 
 - **[November 2026 City Council Candidates](candidates-2026.qmd)** — official statements from all six candidates, transcribed from filings with the City Clerk
 - **[November 2026 City Council Campaign Contributions](campaign-finance-2026.qmd)** — total contributions received and total El Cerrito contributions received, as reported in candidate campaign finance filings, with the dates covered
+- **[2026 Election Results](election-results-2026.qmd)** — official results for the El Cerrito City Council race, Measure C, two district measures, and all 14 state propositions, with Contra Costa and Orange counties compared
 - **[How El Cerrito Voters Used Their Two City Council Votes](council-votes-2026.qmd)** — my analysis of the certified ballot-level results for the November 3, 2026 City Council race: which candidates voters paired, and how the San Pablo Avenue precincts decided the race for second place
 
 ::: {.source-note}

@@ -123,6 +123,8 @@ website:
             text: November 2026 Candidates
           - href: elections/campaign-finance-2026.qmd
             text: 2026 Campaign Contributions
+          - href: elections/election-results-2026.qmd
+            text: 2026 Election Results
           - href: elections/council-votes-2026.qmd
             text: How Voters Used Their Two Votes
     right:
