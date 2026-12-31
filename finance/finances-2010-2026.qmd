@@ -14,8 +14,6 @@ resources:
 - **Written report (Word, 14 pages):** [El Cerrito Finances, 2010–2026](files/El_Cerrito_Finances_2010-2026.docx)
 - **Companion workbook (Excel):** [annual figures, inflation calculations, sources and charts](files/El_Cerrito_Finances_2010-2026.xlsx)
 
-*Both files are Draft 11, dated December 30, 2026. The items still to be confirmed are listed [below](#items-still-to-be-confirmed).*
-
 ## Executive summary
 
 The City's fiscal year runs from July 1 to June 30. Fiscal year 2026 (FY2026) ended June 30, 2026. The General Fund is the City's main operating fund. It pays for most day-to-day services, including police and fire.
@@ -66,15 +64,3 @@ Open the **Start here** tab first. It links to every other tab. The main groups 
 - **Streets, storm drains and capital projects**
 - **Pensions, pay and overtime:** no employee names are included
 - **Sources and checks:** the document behind each set of figures, and tests that the totals agree
-
-## Items still to be confirmed
-
-- **Overtime hours are estimates.** They are calculated from overtime pay and published pay rates, not from timecards.
-- **Street replacement cost.** The 2023 pavement report appears to contain an arithmetic error in its replacement-cost table. The consultant has not confirmed a corrected figure.
-- **Overhead charged to other funds.** The new FY2027–28 amounts and the actual FY2026 charges have not been verified.
-- **Storm drain project amounts.** Individual project figures come from the proposed budget and need to be checked against the adopted one.
-- **Affordable housing costs and storm drain plans.** Public records requests are pending.
-
-## How this relates to the other Finance pages
-
-This report uses the audited FY2026 figures. [Budget vs. Actual](budget-actual.qmd) and the [Budget KPI Model](budget-kpi-model.qmd) were written before the audit and use the City's preliminary figures, including a preliminary deficit of $1,083,711. Where they differ, use the audited figures here.
