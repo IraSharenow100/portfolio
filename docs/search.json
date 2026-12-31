@@ -1029,53 +1029,81 @@
     "text": "FY2022–FY2025\nNo going-concern designation or dedicated note in any of these four years. Auditor of record changed to Chavan & Associates, LLP beginning with the FY2022 ACFR. These CAFRs contain only standard, boilerplate auditor-responsibility language required under current audit standards (SAS 132) in every modern audit report — not a City-specific finding — and include no “Emphasis of Matter Regarding Going Concern” heading and no dedicated going-concern note.\n\nAll years above verified directly against primary-source CAFR/ACFR PDFs."
   },
   {
-    "objectID": "finance/budget-kpi-model.html",
-    "href": "finance/budget-kpi-model.html",
-    "title": "Budget KPI Model",
+    "objectID": "finance/credit-rating.html",
+    "href": "finance/credit-rating.html",
+    "title": "Credit Rating History",
     "section": "",
-    "text": "A three-indicator model that tests whether El Cerrito’s General Fund is fiscally sustainable, using only the City’s own audited financial statements and a regional inflation benchmark. Each indicator resolves to a pass/fail test against a published number, and every figure traces to a specific document and page.\nFor the underlying revenue/expenditure charts and the FY2025-26 Fourth Quarter update, see Budget vs. Actual."
+    "text": "S&P Global Ratings’ underlying rating (SPUR) on El Cerrito’s certificates of participation (COPs) is the cleanest available measure of the city’s general financial health, independent of any specific bond issuance.\n\n\n\nEl Cerrito S&P Underlying Rating (COPs), Dec 2014 to present\n\n\n\n\n\n\n\n\n\n\nDate\nAction\nRating\n\n\n\n\nDec 2, 2013\nLowered (application of new local GO criteria)\nAA− → A+\n\n\nOct 1, 2018\nLowered — weakened budgetary flexibility\nA+ → A−\n\n\nNov 26, 2019\nLowered two notches — deteriorating budgetary flexibility, second consecutive going-concern audit opinion\nA− → BBB\n\n\nSept 24, 2020\nLowered — negative general fund reserves, COVID-19 impact\nBBB → BBB−\n\n\nSept 29, 2023\nRaised — resolution of going-concern opinions, restored structural balance\nBBB− → BBB\n\n\nSept 9, 2025\nRaised — sustained structural balance, robust reserves\nBBB → A− (current)\n\n\n\n\nSource: S&P Global Ratings rating action publications, each dated as shown above. Ratings shown are the underlying rating (SPUR) on El Cerrito’s certificates of participation (COPs). A related but separate instrument — El Cerrito Public Financing Authority sales tax revenue bonds — follows its own, similar rating track and reached A+ as of September 2025."
   },
   {
-    "objectID": "finance/budget-kpi-model.html#the-model",
-    "href": "finance/budget-kpi-model.html#the-model",
-    "title": "Budget KPI Model",
-    "section": "The Model",
-    "text": "The Model\n\n\n\n\n\n\n\n\nKPI\nTest\nWhat it measures\n\n\n\n\n1. Fiscal sustainability\nActual Revenues &gt; Actual Expenditures\nIs the General Fund living within its means in practice?\n\n\n2. Budget discipline\nOriginal Budgeted Expenditures ≥ Actual Expenditures\nDoes the adopted budget hold, or does actual spending routinely outrun the plan the city started the year with?\n\n\n3. Real spending growth\nGrowth in Actual Expenditures ≤ regional CPI growth\nIs spending growth outpacing inflation?\n\n\n\nNote on KPI 2: the benchmark is the Original (as-adopted) budget, not the Final (year-end amended) budget. Comparing Actual to Final is close to circular — cities routinely amend budgets upward mid-year to match emerging spending, so Actual will almost always track Final closely regardless of discipline. Comparing Actual to Original tests whether the plan the council adopted actually held."
+    "objectID": "finance/budget-actual.html",
+    "href": "finance/budget-actual.html",
+    "title": "Budget vs. Actual",
+    "section": "",
+    "text": "For the KPI scorecard synthesizing this data, see Budget KPI Model.\nSource: each fiscal year’s CAFR/ACFR General Fund Budgetary Comparison Schedule (Original / Final / Actual). FY2025-26 figures are preliminary/unaudited — final audit (ACFR) expected to Council December 2026."
   },
   {
-    "objectID": "finance/budget-kpi-model.html#scorecard",
-    "href": "finance/budget-kpi-model.html#scorecard",
-    "title": "Budget KPI Model",
-    "section": "Scorecard",
-    "text": "Scorecard\n\n\n\n\n\n\n\n\nFiscal Year\nKPI 1 (Revenue &gt; Expenditure)\nKPI 2 (Original Budget ≥ Actual)\n\n\n\n\nFY 2013-14\n✗\n✗\n\n\nFY 2014-15\n✗\n✗\n\n\nFY 2015-16\n✓\n✗\n\n\nFY 2016-17\n✓\n✗\n\n\nFY 2017-18\n✗\n✗\n\n\nFY 2018-19\n✗\n✗\n\n\nFY 2019-20\n✓\n✓\n\n\nFY 2020-21\n✓\n✓\n\n\nFY 2021-22\n✓\n✗\n\n\nFY 2022-23\n✓\n✓\n\n\nFY 2023-24\n✓\n✗\n\n\nFY 2024-25\n✓\n✗\n\n\nFY 2025-26 (Prelim.)\n✗\n✗\n\n\n\nKPI 2 fails in 10 of the 13 years measured — Actual Expenditures have repeatedly exceeded the Original adopted budget, not just in the years before the State Auditor’s report but across most of the study period, including several recent years that pass KPI 1."
+    "objectID": "finance/budget-actual.html#revenue-vs.-expenditure",
+    "href": "finance/budget-actual.html#revenue-vs.-expenditure",
+    "title": "Budget vs. Actual",
+    "section": "Revenue vs. Expenditure",
+    "text": "Revenue vs. Expenditure"
   },
   {
-    "objectID": "finance/budget-kpi-model.html#kpi-1-revenue-vs.-expenditure",
-    "href": "finance/budget-kpi-model.html#kpi-1-revenue-vs.-expenditure",
-    "title": "Budget KPI Model",
-    "section": "KPI 1: Revenue vs. Expenditure",
-    "text": "KPI 1: Revenue vs. Expenditure\n\nThe General Fund ran deficits (expenditures exceeding revenues) in FY2013-14, FY2014-15, FY2017-18, and FY2018-19 — the years leading up to the period covered by the State Auditor’s fiscal-health review.\nRevenues exceeded expenditures in every year from FY2019-20 through FY2024-25, including two years with unusually large surpluses — $6.0 million in FY2020-21 and $6.8 million in FY2021-22, well above the $0.6 million high seen in the prior surplus years (FY2015-16, FY2016-17).\nThe preliminary FY2025-26 figures show a return to deficit — Actual Expenditures exceeding Actual Revenues by roughly $1.1 million, the first deficit in this dataset since FY2018-19. This figure is unaudited and may be revised.\nSource: City of El Cerrito ACFR/CAFR, General Fund Budgetary Comparison Schedules, FY2013-14–FY2024-25 (audited); FY2025-26 Q4 Budget Update & Agenda Bill 8.A, 9/15/2026 (unaudited)."
+    "objectID": "finance/budget-actual.html#annual-surplus-deficit",
+    "href": "finance/budget-actual.html#annual-surplus-deficit",
+    "title": "Budget vs. Actual",
+    "section": "Annual Surplus / (Deficit)",
+    "text": "Annual Surplus / (Deficit)\nFY2025-26 is a preliminary $1,083,711 deficit — the first deficit year since FY2018-19."
   },
   {
-    "objectID": "finance/budget-kpi-model.html#kpi-2-original-budget-vs.-actual-expenditures",
-    "href": "finance/budget-kpi-model.html#kpi-2-original-budget-vs.-actual-expenditures",
-    "title": "Budget KPI Model",
-    "section": "KPI 2: Original Budget vs. Actual Expenditures",
-    "text": "KPI 2: Original Budget vs. Actual Expenditures\n\nActual Expenditures exceeded the Original adopted budget in 10 of the 13 fiscal years measured — FY2013-14 through FY2018-19 without exception, then intermittently since (FY2021-22, FY2023-24, FY2024-25, and the preliminary FY2025-26). The two exceptions since FY2018-19, FY2019-20 and FY2020-21, are also the years with the largest KPI 1 surpluses.\n\nHow the gap gets closed: mid-year amendments\nThe mechanism that keeps the Final (year-end amended) budget looking disciplined, even when the Original budget was not, is the mid-year amendment process:\n\n\n\nFiscal Year\nOriginal Budget Exp.\nFinal Budget Exp.\nIncrease\n\n\n\n\nFY 2023-24\n$47,852,822\n$51,369,923\n$3,517,101\n\n\nFY 2024-25\n$50,594,164\n$52,567,070\n$1,972,906\n\n\nFY 2025-26 (Prelim.)\n$53,764,017\n$56,898,999\n$3,134,982\n\n\n3-Year Average\n\n\n$2,874,996\n\n\n\nThe budget is revised upward by an average of roughly $2.9 million between adoption and year-end in each of the last three fiscal years — which is why a KPI 2 test against the Final budget would pass in years where a test against the Original budget fails."
+    "objectID": "finance/budget-actual.html#original-budget-vs.-actual-expenditures",
+    "href": "finance/budget-actual.html#original-budget-vs.-actual-expenditures",
+    "title": "Budget vs. Actual",
+    "section": "Original Budget vs. Actual Expenditures",
+    "text": "Original Budget vs. Actual Expenditures\nActual expenditures exceeded the original adopted budget in 10 of the last 13 fiscal years. FY2025-26 has the largest gap in the series: actual spending ran $2,754,945 over the original adopted budget."
   },
   {
-    "objectID": "finance/budget-kpi-model.html#kpi-3-expenditure-growth-vs.-inflation",
-    "href": "finance/budget-kpi-model.html#kpi-3-expenditure-growth-vs.-inflation",
-    "title": "Budget KPI Model",
-    "section": "KPI 3: Expenditure Growth vs. Inflation",
-    "text": "KPI 3: Expenditure Growth vs. Inflation\n\nOver the five-year period FY2020-21 to FY2025-26 (preliminary/unaudited):\n\n\n\n\n\n\n\n\n\n\nMeasure\nFY2020-21\nFY2025-26\nTotal Change\nCAGR\n\n\n\n\nActual General Fund Expenditures\n$37,210,630\n$56,518,962\n+51.9%\n+8.7%/yr\n\n\nBay Area CPI-U (June 2021 → June 2026)\n309.497\n369.913\n+19.5%\n+3.6%/yr\n\n\n\nGeneral Fund expenditures grew at roughly 2.7 times the rate of regional inflation over this five-year window. The gap widens each year rather than closing.\nSource: U.S. Bureau of Labor Statistics, CPI-U, All Items, San Francisco-Oakland-Hayward, CA (CBSA), series CUURA422SA0, via FRED, Federal Reserve Bank of St. Louis (data through August 2026, updated September 11, 2026)."
+    "objectID": "finance/budget-actual.html#fy2025-26-fourth-quarter-update",
+    "href": "finance/budget-actual.html#fy2025-26-fourth-quarter-update",
+    "title": "Budget vs. Actual",
+    "section": "FY2025-26 Fourth Quarter Update",
+    "text": "FY2025-26 Fourth Quarter Update\n\n\n\n\nAmount\n\n\n\n\nActual Revenue\n$55,435,251\n\n\nActual Expenditure\n$56,518,962\n\n\nDeficit\n$1,083,711\n\n\n\nSource: City of El Cerrito FY2025-26 Q4 General Fund Budget Update (through 6/30/2026); Agenda Bill 8.A, September 15, 2026."
   },
   {
-    "objectID": "finance/budget-kpi-model.html#notes",
-    "href": "finance/budget-kpi-model.html#notes",
-    "title": "Budget KPI Model",
-    "section": "Notes",
-    "text": "Notes\nFY2025-26 figures throughout are preliminary and unaudited; the City’s ACFR for that year is expected December 2026 and may revise these numbers. The FY2025-26 Final Budget Expenditure figure ($56,898,999) is $12,420 higher than Original Budget plus itemized amendments ($53,764,017 + $3,147,402 = $56,911,419) in the source documents; the source of this small gap was not identified during extraction. This model tests three narrow, specific indicators — it does not evaluate service levels, infrastructure condition, or capital planning."
+    "objectID": "finance/budget-actual.html#police-vs.-fire-actual-spending",
+    "href": "finance/budget-actual.html#police-vs.-fire-actual-spending",
+    "title": "Budget vs. Actual",
+    "section": "Police vs. Fire: Actual Spending",
+    "text": "Police vs. Fire: Actual Spending\nA Police/Fire split exists only for FY2019-20, FY2020-21, and FY2024-25–FY2025-26 (budget-book basis for the latter two, not the ACFR schedule). Other years report a single combined “Public Safety” line."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ira Sharenow",
+    "section": "",
+    "text": "I’m a data analyst with an M.A. in Mathematics and an M.S. in Business from the University of Wisconsin-Madison. I work primarily in R, with growing experience in Python, SQL, Power BI, and Tableau.\nThis site collects analytical projects using public data, built with reproducible tools: R, Quarto, and Git/GitHub.\n\n\n\n\n\n\nVan Vleck Hall, home of the UW–Madison Department of Mathematics\n\n\n\n\n\n\n\nGrainger Hall, home of the Wisconsin School of Business"
+  },
+  {
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "Ira Sharenow",
+    "section": "",
+    "text": "I’m a data analyst with an M.A. in Mathematics and an M.S. in Business from the University of Wisconsin-Madison. I work primarily in R, with growing experience in Python, SQL, Power BI, and Tableau.\nThis site collects analytical projects using public data, built with reproducible tools: R, Quarto, and Git/GitHub.\n\n\n\n\n\n\nVan Vleck Hall, home of the UW–Madison Department of Mathematics\n\n\n\n\n\n\n\nGrainger Hall, home of the Wisconsin School of Business"
+  },
+  {
+    "objectID": "index.html#project-areas",
+    "href": "index.html#project-areas",
+    "title": "Ira Sharenow",
+    "section": "Project Areas",
+    "text": "Project Areas\n\nFinance — El Cerrito municipal finance: credit rating, audits, borrowing, and tax collections\nLibrary — El Cerrito library issue: history, Measure C, Task Force, cost disclosures, and key votes\nTransportation — Richmond Street bike lanes, San Pablo Avenue, Ohlone Greenway, and parking management\nPublic Safety — Fire and Police departments: organization, staffing, and budget\nIncident Data — Police and Fire incident data analysis\nStudies — the Service Delivery and Compensation studies, and the sequencing problem between them\nElections — official candidate statements, November 2026 City Council race"
+  },
+  {
+    "objectID": "index.html#contact-links",
+    "href": "index.html#contact-links",
+    "title": "Ira Sharenow",
+    "section": "Contact & Links",
+    "text": "Contact & Links\n\nirasharenow100@gmail.com\nTableau Public Profile"
   },
   {
     "objectID": "toc.html",
@@ -1096,7 +1124,7 @@
     "href": "toc.html#finance",
     "title": "Table of Contents",
     "section": "Finance",
-    "text": "Finance\n\nOverview\nBudget KPI Model\nBudget vs. Actual\nCredit Rating\nGoing-Concern Audits\nState Auditor Report\nTRAN Borrowing\nTax Collections\nRDA Dissolution"
+    "text": "Finance\n\nOverview\nEl Cerrito Finances, 2010–2026\nBudget KPI Model\nBudget vs. Actual\nCredit Rating\nGoing-Concern Audits\nState Auditor Report\nTRAN Borrowing\nTax Collections\nRDA Dissolution"
   },
   {
     "objectID": "toc.html#library",
@@ -1148,81 +1176,102 @@
     "text": "Elsewhere\n\nTableau Public Profile\nGitHub"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Ira Sharenow",
+    "objectID": "finance/budget-kpi-model.html",
+    "href": "finance/budget-kpi-model.html",
+    "title": "Budget KPI Model",
     "section": "",
-    "text": "I’m a data analyst with an M.A. in Mathematics and an M.S. in Business from the University of Wisconsin-Madison. I work primarily in R, with growing experience in Python, SQL, Power BI, and Tableau.\nThis site collects analytical projects using public data, built with reproducible tools: R, Quarto, and Git/GitHub.\n\n\n\n\n\n\nVan Vleck Hall, home of the UW–Madison Department of Mathematics\n\n\n\n\n\n\n\nGrainger Hall, home of the Wisconsin School of Business"
+    "text": "A three-indicator model that tests whether El Cerrito’s General Fund is fiscally sustainable, using only the City’s own audited financial statements and a regional inflation benchmark. Each indicator resolves to a pass/fail test against a published number, and every figure traces to a specific document and page.\nFor the underlying revenue/expenditure charts and the FY2025-26 Fourth Quarter update, see Budget vs. Actual."
   },
   {
-    "objectID": "index.html#about",
-    "href": "index.html#about",
-    "title": "Ira Sharenow",
+    "objectID": "finance/budget-kpi-model.html#the-model",
+    "href": "finance/budget-kpi-model.html#the-model",
+    "title": "Budget KPI Model",
+    "section": "The Model",
+    "text": "The Model\n\n\n\n\n\n\n\n\nKPI\nTest\nWhat it measures\n\n\n\n\n1. Fiscal sustainability\nActual Revenues &gt; Actual Expenditures\nIs the General Fund living within its means in practice?\n\n\n2. Budget discipline\nOriginal Budgeted Expenditures ≥ Actual Expenditures\nDoes the adopted budget hold, or does actual spending routinely outrun the plan the city started the year with?\n\n\n3. Real spending growth\nGrowth in Actual Expenditures ≤ regional CPI growth\nIs spending growth outpacing inflation?\n\n\n\nNote on KPI 2: the benchmark is the Original (as-adopted) budget, not the Final (year-end amended) budget. Comparing Actual to Final is close to circular — cities routinely amend budgets upward mid-year to match emerging spending, so Actual will almost always track Final closely regardless of discipline. Comparing Actual to Original tests whether the plan the council adopted actually held."
+  },
+  {
+    "objectID": "finance/budget-kpi-model.html#scorecard",
+    "href": "finance/budget-kpi-model.html#scorecard",
+    "title": "Budget KPI Model",
+    "section": "Scorecard",
+    "text": "Scorecard\n\n\n\n\n\n\n\n\nFiscal Year\nKPI 1 (Revenue &gt; Expenditure)\nKPI 2 (Original Budget ≥ Actual)\n\n\n\n\nFY 2013-14\n✗\n✗\n\n\nFY 2014-15\n✗\n✗\n\n\nFY 2015-16\n✓\n✗\n\n\nFY 2016-17\n✓\n✗\n\n\nFY 2017-18\n✗\n✗\n\n\nFY 2018-19\n✗\n✗\n\n\nFY 2019-20\n✓\n✓\n\n\nFY 2020-21\n✓\n✓\n\n\nFY 2021-22\n✓\n✗\n\n\nFY 2022-23\n✓\n✓\n\n\nFY 2023-24\n✓\n✗\n\n\nFY 2024-25\n✓\n✗\n\n\nFY 2025-26 (Prelim.)\n✗\n✗\n\n\n\nKPI 2 fails in 10 of the 13 years measured — Actual Expenditures have repeatedly exceeded the Original adopted budget, not just in the years before the State Auditor’s report but across most of the study period, including several recent years that pass KPI 1."
+  },
+  {
+    "objectID": "finance/budget-kpi-model.html#kpi-1-revenue-vs.-expenditure",
+    "href": "finance/budget-kpi-model.html#kpi-1-revenue-vs.-expenditure",
+    "title": "Budget KPI Model",
+    "section": "KPI 1: Revenue vs. Expenditure",
+    "text": "KPI 1: Revenue vs. Expenditure\n\nThe General Fund ran deficits (expenditures exceeding revenues) in FY2013-14, FY2014-15, FY2017-18, and FY2018-19 — the years leading up to the period covered by the State Auditor’s fiscal-health review.\nRevenues exceeded expenditures in every year from FY2019-20 through FY2024-25, including two years with unusually large surpluses — $6.0 million in FY2020-21 and $6.8 million in FY2021-22, well above the $0.6 million high seen in the prior surplus years (FY2015-16, FY2016-17).\nThe preliminary FY2025-26 figures show a return to deficit — Actual Expenditures exceeding Actual Revenues by roughly $1.1 million, the first deficit in this dataset since FY2018-19. This figure is unaudited and may be revised.\nSource: City of El Cerrito ACFR/CAFR, General Fund Budgetary Comparison Schedules, FY2013-14–FY2024-25 (audited); FY2025-26 Q4 Budget Update & Agenda Bill 8.A, 9/15/2026 (unaudited)."
+  },
+  {
+    "objectID": "finance/budget-kpi-model.html#kpi-2-original-budget-vs.-actual-expenditures",
+    "href": "finance/budget-kpi-model.html#kpi-2-original-budget-vs.-actual-expenditures",
+    "title": "Budget KPI Model",
+    "section": "KPI 2: Original Budget vs. Actual Expenditures",
+    "text": "KPI 2: Original Budget vs. Actual Expenditures\n\nActual Expenditures exceeded the Original adopted budget in 10 of the 13 fiscal years measured — FY2013-14 through FY2018-19 without exception, then intermittently since (FY2021-22, FY2023-24, FY2024-25, and the preliminary FY2025-26). The two exceptions since FY2018-19, FY2019-20 and FY2020-21, are also the years with the largest KPI 1 surpluses.\n\nHow the gap gets closed: mid-year amendments\nThe mechanism that keeps the Final (year-end amended) budget looking disciplined, even when the Original budget was not, is the mid-year amendment process:\n\n\n\nFiscal Year\nOriginal Budget Exp.\nFinal Budget Exp.\nIncrease\n\n\n\n\nFY 2023-24\n$47,852,822\n$51,369,923\n$3,517,101\n\n\nFY 2024-25\n$50,594,164\n$52,567,070\n$1,972,906\n\n\nFY 2025-26 (Prelim.)\n$53,764,017\n$56,898,999\n$3,134,982\n\n\n3-Year Average\n\n\n$2,874,996\n\n\n\nThe budget is revised upward by an average of roughly $2.9 million between adoption and year-end in each of the last three fiscal years — which is why a KPI 2 test against the Final budget would pass in years where a test against the Original budget fails."
+  },
+  {
+    "objectID": "finance/budget-kpi-model.html#kpi-3-expenditure-growth-vs.-inflation",
+    "href": "finance/budget-kpi-model.html#kpi-3-expenditure-growth-vs.-inflation",
+    "title": "Budget KPI Model",
+    "section": "KPI 3: Expenditure Growth vs. Inflation",
+    "text": "KPI 3: Expenditure Growth vs. Inflation\n\nOver the five-year period FY2020-21 to FY2025-26 (preliminary/unaudited):\n\n\n\n\n\n\n\n\n\n\nMeasure\nFY2020-21\nFY2025-26\nTotal Change\nCAGR\n\n\n\n\nActual General Fund Expenditures\n$37,210,630\n$56,518,962\n+51.9%\n+8.7%/yr\n\n\nBay Area CPI-U (June 2021 → June 2026)\n309.497\n369.913\n+19.5%\n+3.6%/yr\n\n\n\nGeneral Fund expenditures grew at roughly 2.7 times the rate of regional inflation over this five-year window. The gap widens each year rather than closing.\nSource: U.S. Bureau of Labor Statistics, CPI-U, All Items, San Francisco-Oakland-Hayward, CA (CBSA), series CUURA422SA0, via FRED, Federal Reserve Bank of St. Louis (data through August 2026, updated September 11, 2026)."
+  },
+  {
+    "objectID": "finance/budget-kpi-model.html#notes",
+    "href": "finance/budget-kpi-model.html#notes",
+    "title": "Budget KPI Model",
+    "section": "Notes",
+    "text": "Notes\nFY2025-26 figures throughout are preliminary and unaudited; the City’s ACFR for that year is expected December 2026 and may revise these numbers. The FY2025-26 Final Budget Expenditure figure ($56,898,999) is $12,420 higher than Original Budget plus itemized amendments ($53,764,017 + $3,147,402 = $56,911,419) in the source documents; the source of this small gap was not identified during extraction. This model tests three narrow, specific indicators — it does not evaluate service levels, infrastructure condition, or capital planning."
+  },
+  {
+    "objectID": "finance/finances-2010-2026.html",
+    "href": "finance/finances-2010-2026.html",
+    "title": "El Cerrito Finances, 2010–2026",
     "section": "",
-    "text": "I’m a data analyst with an M.A. in Mathematics and an M.S. in Business from the University of Wisconsin-Madison. I work primarily in R, with growing experience in Python, SQL, Power BI, and Tableau.\nThis site collects analytical projects using public data, built with reproducible tools: R, Quarto, and Git/GitHub.\n\n\n\n\n\n\nVan Vleck Hall, home of the UW–Madison Department of Mathematics\n\n\n\n\n\n\n\nGrainger Hall, home of the Wisconsin School of Business"
+    "text": "Written report (Word, 14 pages): El Cerrito Finances, 2010–2026\nCompanion workbook (Excel): annual figures, inflation calculations, sources and charts\n\nBoth files are Draft 11, dated December 30, 2026. The items still to be confirmed are listed below."
   },
   {
-    "objectID": "index.html#project-areas",
-    "href": "index.html#project-areas",
-    "title": "Ira Sharenow",
-    "section": "Project Areas",
-    "text": "Project Areas\n\nFinance — El Cerrito municipal finance: credit rating, audits, borrowing, and tax collections\nLibrary — El Cerrito library issue: history, Measure C, Task Force, cost disclosures, and key votes\nTransportation — Richmond Street bike lanes, San Pablo Avenue, Ohlone Greenway, and parking management\nPublic Safety — Fire and Police departments: organization, staffing, and budget\nIncident Data — Police and Fire incident data analysis\nStudies — the Service Delivery and Compensation studies, and the sequencing problem between them\nElections — official candidate statements, November 2026 City Council race"
-  },
-  {
-    "objectID": "index.html#contact-links",
-    "href": "index.html#contact-links",
-    "title": "Ira Sharenow",
-    "section": "Contact & Links",
-    "text": "Contact & Links\n\nirasharenow100@gmail.com\nTableau Public Profile"
-  },
-  {
-    "objectID": "finance/budget-actual.html",
-    "href": "finance/budget-actual.html",
-    "title": "Budget vs. Actual",
+    "objectID": "finance/finances-2010-2026.html#download-the-report-and-workbook",
+    "href": "finance/finances-2010-2026.html#download-the-report-and-workbook",
+    "title": "El Cerrito Finances, 2010–2026",
     "section": "",
-    "text": "For the KPI scorecard synthesizing this data, see Budget KPI Model.\nSource: each fiscal year’s CAFR/ACFR General Fund Budgetary Comparison Schedule (Original / Final / Actual). FY2025-26 figures are preliminary/unaudited — final audit (ACFR) expected to Council December 2026."
+    "text": "Written report (Word, 14 pages): El Cerrito Finances, 2010–2026\nCompanion workbook (Excel): annual figures, inflation calculations, sources and charts\n\nBoth files are Draft 11, dated December 30, 2026. The items still to be confirmed are listed below."
   },
   {
-    "objectID": "finance/budget-actual.html#revenue-vs.-expenditure",
-    "href": "finance/budget-actual.html#revenue-vs.-expenditure",
-    "title": "Budget vs. Actual",
-    "section": "Revenue vs. Expenditure",
-    "text": "Revenue vs. Expenditure"
+    "objectID": "finance/finances-2010-2026.html#executive-summary",
+    "href": "finance/finances-2010-2026.html#executive-summary",
+    "title": "El Cerrito Finances, 2010–2026",
+    "section": "Executive summary",
+    "text": "Executive summary\nThe City’s fiscal year runs from July 1 to June 30. Fiscal year 2026 (FY2026) ended June 30, 2026. The General Fund is the City’s main operating fund. It pays for most day-to-day services, including police and fire.\n\nThe General Fund ran a deficit in FY2026. The audited deficit was $1,064,899 after transfers. The original budget had planned a $15,775 surplus.\nReserves fell. The General Fund balance was $23,091,859 on June 30, 2026, down $1,158,649 from the year before. That includes a $93,750 correction to the prior year.\nSpending was above the original budget but below the final one. Expenditures were $54,780,353. That is $1,778,065 (3.4%) over the original budget and $404,015 under the final, amended budget.\nTax collections have grown faster than inflation. General Fund taxes rose from $15,566,263 in FY2010 to $38,183,768 in FY2026. That is 145.3%, or 53.4% after inflation.\nPension payments are rising. The City’s payments to CalPERS, the state pension system, reached $11,262,357 in FY2026, up 9.7% in one year.\nStreet conditions have declined. The annual pavement score fell from 82 in 2018 to 65 in 2025, on a scale of 0 to 100.\nThe next two budgets also project deficits. They are $250,377 in FY2027 and $261,217 in FY2028, including one-time payments for fire equipment.\n\nSource: City of El Cerrito FY2026 audited annual financial report (ACFR), pp. 40, 87–93; FY2027–28 adopted budget; Metropolitan Transportation Commission (MTC) annual pavement scores. The report gives the full source list."
   },
   {
-    "objectID": "finance/budget-actual.html#annual-surplus-deficit",
-    "href": "finance/budget-actual.html#annual-surplus-deficit",
-    "title": "Budget vs. Actual",
-    "section": "Annual Surplus / (Deficit)",
-    "text": "Annual Surplus / (Deficit)\nFY2025-26 is a preliminary $1,083,711 deficit — the first deficit year since FY2018-19."
+    "objectID": "finance/finances-2010-2026.html#selected-charts",
+    "href": "finance/finances-2010-2026.html#selected-charts",
+    "title": "El Cerrito Finances, 2010–2026",
+    "section": "Selected charts",
+    "text": "Selected charts\n\nFY2026 General Fund: original budget, final budget and actual result\n\n\n\n\n\nSource: FY2026 ACFR, p. 87. Includes transfers.\n\n\nGeneral Fund balance at year end, FY2010–FY2026\n\n\n\n\n\nSource: annual audits, FY2010–FY2026. Not adjusted for inflation. Includes restricted amounts.\n\n\nGeneral Fund spending by function: change after inflation, FY2018–FY2026\n\n\n\n\n\nSource: annual audits; Bay Area Consumer Price Index. Community development includes a one-time $1.05 million contribution in FY2026.\n\n\nAnnual pavement score, 2016–2025\n\n\n\n\n\nSource: MTC annual Pavement Condition Index (PCI) data. These are single-year scores, not three-year averages."
   },
   {
-    "objectID": "finance/budget-actual.html#original-budget-vs.-actual-expenditures",
-    "href": "finance/budget-actual.html#original-budget-vs.-actual-expenditures",
-    "title": "Budget vs. Actual",
-    "section": "Original Budget vs. Actual Expenditures",
-    "text": "Original Budget vs. Actual Expenditures\nActual expenditures exceeded the original adopted budget in 10 of the last 13 fiscal years. FY2025-26 has the largest gap in the series: actual spending ran $2,754,945 over the original adopted budget."
+    "objectID": "finance/finances-2010-2026.html#what-is-in-the-workbook",
+    "href": "finance/finances-2010-2026.html#what-is-in-the-workbook",
+    "title": "El Cerrito Finances, 2010–2026",
+    "section": "What is in the workbook",
+    "text": "What is in the workbook\nOpen the Start here tab first. It links to every other tab. The main groups are:\n\nGeneral Fund, FY2010–FY2026: revenue, spending and balances, in original dollars and adjusted for inflation\nFY2026 results: the audited result compared with the original and final budgets\nAdopted budgets: FY2027 and FY2028\nStreets, storm drains and capital projects\nPensions, pay and overtime: no employee names are included\nSources and checks: the document behind each set of figures, and tests that the totals agree"
   },
   {
-    "objectID": "finance/budget-actual.html#fy2025-26-fourth-quarter-update",
-    "href": "finance/budget-actual.html#fy2025-26-fourth-quarter-update",
-    "title": "Budget vs. Actual",
-    "section": "FY2025-26 Fourth Quarter Update",
-    "text": "FY2025-26 Fourth Quarter Update\n\n\n\n\nAmount\n\n\n\n\nActual Revenue\n$55,435,251\n\n\nActual Expenditure\n$56,518,962\n\n\nDeficit\n$1,083,711\n\n\n\nSource: City of El Cerrito FY2025-26 Q4 General Fund Budget Update (through 6/30/2026); Agenda Bill 8.A, September 15, 2026."
+    "objectID": "finance/finances-2010-2026.html#items-still-to-be-confirmed",
+    "href": "finance/finances-2010-2026.html#items-still-to-be-confirmed",
+    "title": "El Cerrito Finances, 2010–2026",
+    "section": "Items still to be confirmed",
+    "text": "Items still to be confirmed\n\nOvertime hours are estimates. They are calculated from overtime pay and published pay rates, not from timecards.\nStreet replacement cost. The 2023 pavement report appears to contain an arithmetic error in its replacement-cost table. The consultant has not confirmed a corrected figure.\nOverhead charged to other funds. The new FY2027–28 amounts and the actual FY2026 charges have not been verified.\nStorm drain project amounts. Individual project figures come from the proposed budget and need to be checked against the adopted one.\nAffordable housing costs and storm drain plans. Public records requests are pending."
   },
   {
-    "objectID": "finance/budget-actual.html#police-vs.-fire-actual-spending",
-    "href": "finance/budget-actual.html#police-vs.-fire-actual-spending",
-    "title": "Budget vs. Actual",
-    "section": "Police vs. Fire: Actual Spending",
-    "text": "Police vs. Fire: Actual Spending\nA Police/Fire split exists only for FY2019-20, FY2020-21, and FY2024-25–FY2025-26 (budget-book basis for the latter two, not the ACFR schedule). Other years report a single combined “Public Safety” line."
-  },
-  {
-    "objectID": "finance/credit-rating.html",
-    "href": "finance/credit-rating.html",
-    "title": "Credit Rating History",
-    "section": "",
-    "text": "S&P Global Ratings’ underlying rating (SPUR) on El Cerrito’s certificates of participation (COPs) is the cleanest available measure of the city’s general financial health, independent of any specific bond issuance.\n\n\n\nEl Cerrito S&P Underlying Rating (COPs), Dec 2014 to present\n\n\n\n\n\n\n\n\n\n\nDate\nAction\nRating\n\n\n\n\nDec 2, 2013\nLowered (application of new local GO criteria)\nAA− → A+\n\n\nOct 1, 2018\nLowered — weakened budgetary flexibility\nA+ → A−\n\n\nNov 26, 2019\nLowered two notches — deteriorating budgetary flexibility, second consecutive going-concern audit opinion\nA− → BBB\n\n\nSept 24, 2020\nLowered — negative general fund reserves, COVID-19 impact\nBBB → BBB−\n\n\nSept 29, 2023\nRaised — resolution of going-concern opinions, restored structural balance\nBBB− → BBB\n\n\nSept 9, 2025\nRaised — sustained structural balance, robust reserves\nBBB → A− (current)\n\n\n\n\nSource: S&P Global Ratings rating action publications, each dated as shown above. Ratings shown are the underlying rating (SPUR) on El Cerrito’s certificates of participation (COPs). A related but separate instrument — El Cerrito Public Financing Authority sales tax revenue bonds — follows its own, similar rating track and reached A+ as of September 2025."
+    "objectID": "finance/finances-2010-2026.html#how-this-relates-to-the-other-finance-pages",
+    "href": "finance/finances-2010-2026.html#how-this-relates-to-the-other-finance-pages",
+    "title": "El Cerrito Finances, 2010–2026",
+    "section": "How this relates to the other Finance pages",
+    "text": "How this relates to the other Finance pages\nThis report uses the audited FY2026 figures. Budget vs. Actual and the Budget KPI Model were written before the audit and use the City’s preliminary figures, including a preliminary deficit of $1,083,711. Where they differ, use the audited figures here."
   },
   {
     "objectID": "finance/index.html",
@@ -1230,6 +1279,13 @@
     "title": "El Cerrito Finance",
     "section": "",
     "text": "A sourced record of El Cerrito’s financial condition, drawn directly from primary source documents: S&P Global Ratings publications, the City’s audited annual financial reports (CAFRs/ACFRs), the California State Auditor, and the City’s own financial records."
+  },
+  {
+    "objectID": "finance/index.html#full-report",
+    "href": "finance/index.html#full-report",
+    "title": "El Cerrito Finance",
+    "section": "Full report",
+    "text": "Full report\n\nEl Cerrito Finances, 2010–2026 — A 14-page report and companion Excel workbook covering audits, budgets, pensions, pay and streets, with audited FY2026 results"
   },
   {
     "objectID": "finance/index.html#pages",
@@ -1883,6 +1939,13 @@
     "text": "State propositions: Contra Costa and Orange counties compared\nThe table shows the Yes share in each place. The last column is Contra Costa County minus Orange County, in percentage points.\n\n\n\n\n\n\n\n\n\n\nProp.\nCalifornia\nContra Costa County\nOrange County\nDifference (points)\n\n\n\n\n1\n61.22%\n63.57%\n53.78%\n+9.78\n\n\n2\n61.32%\n65.42%\n54.47%\n+10.95\n\n\n3\n60.88%\n64.27%\n51.53%\n+12.74\n\n\n4\n49.83%\n52.86%\n43.22%\n+9.64\n\n\n5\n51.96%\n53.84%\n45.84%\n+8.00\n\n\n37\n62.57%\n65.72%\n57.61%\n+8.11\n\n\n38\n53.91%\n55.04%\n54.74%\n+0.30\n\n\n39\n39.46%\n33.57%\n49.59%\n−16.03\n\n\n40\n47.97%\n47.92%\n41.95%\n+5.97\n\n\n41\n44.74%\n41.38%\n53.84%\n−12.46\n\n\n42\n51.15%\n49.22%\n58.83%\n−9.60\n\n\n43\n42.27%\n38.58%\n50.70%\n−12.12\n\n\n44\n17.99%\n19.23%\n15.64%\n+3.58\n\n\n45\n43.51%\n39.41%\n50.24%\n−10.84\n\n\n\nThe widest gap was on Proposition 39 (voter identification), where Orange County’s Yes share was 16.03 points higher. The narrowest was on Proposition 38 (immunology research bonds), at 0.30 points.\n\nVote counts by county\n\n\n\nProp.\nContra Costa Yes\nContra Costa No\nOrange Yes\nOrange No\n\n\n\n\n1\n277,192\n158,881\n598,931\n514,657\n\n\n2\n285,422\n150,863\n608,922\n508,896\n\n\n3\n282,338\n156,975\n579,246\n544,803\n\n\n4\n227,840\n203,151\n477,344\n627,057\n\n\n5\n229,279\n196,559\n496,150\n586,251\n\n\n37\n286,884\n149,630\n641,313\n471,796\n\n\n38\n240,587\n196,549\n611,246\n505,394\n\n\n39\n149,168\n295,225\n563,912\n573,174\n\n\n40\n212,301\n230,746\n476,292\n659,033\n\n\n41\n179,518\n254,332\n602,684\n516,686\n\n\n42\n216,184\n223,005\n664,696\n465,256\n\n\n43\n167,181\n266,140\n557,258\n541,854\n\n\n44\n83,547\n351,006\n171,393\n924,255\n\n\n45\n171,059\n263,030\n547,163\n541,880"
   },
   {
+    "objectID": "elections/election-results-2026.html#power-bi-report",
+    "href": "elections/election-results-2026.html#power-bi-report",
+    "title": "2026 Election Results",
+    "section": "Power BI report",
+    "text": "Power BI report\nI built this report in Power BI from the county’s cast vote record. It shows how El Cerrito itself voted on the propositions and district measures. These are still images, so the menus and buttons in them do not work. Select an image to see it full size, or download the full report as a PDF.\nThe report was made with earlier state and county figures, so some of its percentages differ from the certified figures in the tables above by about 0.1 point.\n\nEl Cerrito compared with the county and state\nEl Cerrito’s majority differed from the state’s on four propositions. El Cerrito voted Yes on Propositions 4 and 40, which failed statewide, and No on Propositions 38 and 42, which passed.\n\n\n\nPropositions and measures by precinct\nThe lower chart shows Proposition 1. ELCR102 had few ballots, so its percentages are not a reliable comparison.\n\n\n\nCity Council race\nThe 13,194 ballots include 1,143 with no council candidate marked. “SPA” means the three precincts along San Pablo Avenue: ELCR101, ELCR104 and ELCR107.\n\n\n\nHow each candidate’s voters voted on Propositions 1 to 4\nOnly these four propositions were on the same ballot card as the council race, so only these can be linked to council votes.\n\n\n\nCouncil choices of voters who said Yes on Proposition 1"
+  },
+  {
     "objectID": "elections/election-results-2026.html#how-the-figures-were-calculated",
     "href": "elections/election-results-2026.html#how-the-figures-were-calculated",
     "title": "2026 Election Results",
@@ -1895,12 +1958,5 @@
     "title": "2026 Election Results",
     "section": "Sources",
     "text": "Sources\n\nState propositions: California Secretary of State, Statement of Vote, November 3, 2026 General Election, including the Official Declaration of the Vote Results and State Ballot Measures by County.\nCity Council: Contra Costa County Registrar of Voters, certified cast vote record and Statement of Votes Cast, November 3, 2026.\nPower BI report: Contra Costa County Registrar of Voters, cast vote record, November 3, 2026; my counts. State figures in it are unofficial.\nMeasure C: Contra Costa County, June 2, 2026 results by precinct.\nMeasure V and Regional Transit Measure, Contra Costa County: Election Summary Report, “Official Results - Final,” printed November 30, 2026.\nRegional Transit Measure, five-county result: Metropolitan Transportation Commission, District Certifies Approval of Regional Transit Measure, December 9, 2026."
-  },
-  {
-    "objectID": "elections/election-results-2026.html#power-bi-report",
-    "href": "elections/election-results-2026.html#power-bi-report",
-    "title": "2026 Election Results",
-    "section": "Power BI report",
-    "text": "Power BI report\nI built this report in Power BI from the county’s cast vote record. It shows how El Cerrito itself voted on the propositions and district measures. These are still images, so the menus and buttons in them do not work. Select an image to see it full size, or download the full report as a PDF.\nThe report was made with earlier state and county figures, so some of its percentages differ from the certified figures in the tables above by about 0.1 point.\n\nEl Cerrito compared with the county and state\nEl Cerrito’s majority differed from the state’s on four propositions. El Cerrito voted Yes on Propositions 4 and 40, which failed statewide, and No on Propositions 38 and 42, which passed.\n\n\n\nPropositions and measures by precinct\nThe lower chart shows Proposition 1. ELCR102 had few ballots, so its percentages are not a reliable comparison.\n\n\n\nCity Council race\nThe 13,194 ballots include 1,143 with no council candidate marked. “SPA” means the three precincts along San Pablo Avenue: ELCR101, ELCR104 and ELCR107.\n\n\n\nHow each candidate’s voters voted on Propositions 1 to 4\nOnly these four propositions were on the same ballot card as the council race, so only these can be linked to council votes.\n\n\n\nCouncil choices of voters who said Yes on Proposition 1"
   }
 ]

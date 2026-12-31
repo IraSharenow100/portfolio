@@ -1,0 +1,80 @@
+---
+title: "El Cerrito Finances, 2010–2026"
+subtitle: "A review of annual audits, adopted budgets, public payroll records and infrastructure assessments"
+author: "Ira Sharenow"
+date: "December 30, 2026"
+toc: true
+resources:
+  - files/El_Cerrito_Finances_2010-2026.docx
+  - files/El_Cerrito_Finances_2010-2026.xlsx
+---
+
+## Download the report and workbook
+
+- **Written report (Word, 14 pages):** [El Cerrito Finances, 2010–2026](files/El_Cerrito_Finances_2010-2026.docx)
+- **Companion workbook (Excel):** [annual figures, inflation calculations, sources and charts](files/El_Cerrito_Finances_2010-2026.xlsx)
+
+*Both files are Draft 11, dated December 30, 2026. The items still to be confirmed are listed [below](#items-still-to-be-confirmed).*
+
+## Executive summary
+
+The City's fiscal year runs from July 1 to June 30. Fiscal year 2026 (FY2026) ended June 30, 2026. The General Fund is the City's main operating fund. It pays for most day-to-day services, including police and fire.
+
+- **The General Fund ran a deficit in FY2026.** The audited deficit was $1,064,899 after transfers. The original budget had planned a $15,775 surplus.
+- **Reserves fell.** The General Fund balance was $23,091,859 on June 30, 2026, down $1,158,649 from the year before. That includes a $93,750 correction to the prior year.
+- **Spending was above the original budget but below the final one.** Expenditures were $54,780,353. That is $1,778,065 (3.4%) over the original budget and $404,015 under the final, amended budget.
+- **Tax collections have grown faster than inflation.** General Fund taxes rose from $15,566,263 in FY2010 to $38,183,768 in FY2026. That is 145.3%, or 53.4% after inflation.
+- **Pension payments are rising.** The City's payments to CalPERS, the state pension system, reached $11,262,357 in FY2026, up 9.7% in one year.
+- **Street conditions have declined.** The annual pavement score fell from 82 in 2018 to 65 in 2025, on a scale of 0 to 100.
+- **The next two budgets also project deficits.** They are $250,377 in FY2027 and $261,217 in FY2028, including one-time payments for fire equipment.
+
+Source: City of El Cerrito FY2026 audited annual financial report (ACFR), pp. 40, 87–93; FY2027–28 adopted budget; Metropolitan Transportation Commission (MTC) annual pavement scores. The report gives the full source list.
+
+## Selected charts
+
+### FY2026 General Fund: original budget, final budget and actual result
+
+![](images/finances-2010-2026/fy2026-budget-vs-actual.png){width="90%" fig-align="center" fig-alt="Bar chart. Original budget: 15,775 dollar surplus. Final budget: 3,119,205 dollar deficit. Audited actual: 1,064,899 dollar deficit."}
+
+Source: FY2026 ACFR, p. 87. Includes transfers.
+
+### General Fund balance at year end, FY2010–FY2026
+
+![](images/finances-2010-2026/general-fund-balance.png){width="90%" fig-align="center" fig-alt="Line chart. The balance falls from 3.0 million dollars in 2010 to slightly below zero in 2020, then rises to 23.1 million dollars in 2023 and is 23.1 million dollars in 2026."}
+
+Source: annual audits, FY2010–FY2026. Not adjusted for inflation. Includes restricted amounts.
+
+### General Fund spending by function: change after inflation, FY2018–FY2026
+
+![](images/finances-2010-2026/real-spending-change.png){width="90%" fig-align="center" fig-alt="Bar chart. Community development up 59.3 percent, general government up 27.7 percent, public safety up 16.3 percent, public works up 12.5 percent, recreation down 4.2 percent."}
+
+Source: annual audits; Bay Area Consumer Price Index. Community development includes a one-time $1.05 million contribution in FY2026.
+
+### Annual pavement score, 2016–2025
+
+![](images/finances-2010-2026/pavement-condition.png){width="90%" fig-align="center" fig-alt="Line chart. The pavement condition index falls from 85 in 2016 to 65 in 2025."}
+
+Source: MTC annual Pavement Condition Index (PCI) data. These are single-year scores, not three-year averages.
+
+## What is in the workbook
+
+Open the **Start here** tab first. It links to every other tab. The main groups are:
+
+- **General Fund, FY2010–FY2026:** revenue, spending and balances, in original dollars and adjusted for inflation
+- **FY2026 results:** the audited result compared with the original and final budgets
+- **Adopted budgets:** FY2027 and FY2028
+- **Streets, storm drains and capital projects**
+- **Pensions, pay and overtime:** no employee names are included
+- **Sources and checks:** the document behind each set of figures, and tests that the totals agree
+
+## Items still to be confirmed
+
+- **Overtime hours are estimates.** They are calculated from overtime pay and published pay rates, not from timecards.
+- **Street replacement cost.** The 2023 pavement report appears to contain an arithmetic error in its replacement-cost table. The consultant has not confirmed a corrected figure.
+- **Overhead charged to other funds.** The new FY2027–28 amounts and the actual FY2026 charges have not been verified.
+- **Storm drain project amounts.** Individual project figures come from the proposed budget and need to be checked against the adopted one.
+- **Affordable housing costs and storm drain plans.** Public records requests are pending.
+
+## How this relates to the other Finance pages
+
+This report uses the audited FY2026 figures. [Budget vs. Actual](budget-actual.qmd) and the [Budget KPI Model](budget-kpi-model.qmd) were written before the audit and use the City's preliminary figures, including a preliminary deficit of $1,083,711. Where they differ, use the audited figures here.

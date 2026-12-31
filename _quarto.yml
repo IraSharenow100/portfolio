@@ -25,6 +25,8 @@ website:
         menu:
           - href: finance/index.qmd
             text: Overview
+          - href: finance/finances-2010-2026.qmd
+            text: "El Cerrito Finances, 2010–2026"
           - href: finance/budget-kpi-model.qmd
             text: Budget KPI Model
           - href: finance/budget-actual.qmd

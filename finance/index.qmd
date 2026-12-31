@@ -6,6 +6,10 @@ A sourced record of El Cerrito's financial condition, drawn directly from primar
 
 ![General Fund: Actual Revenue vs. Expenditure, FY2013-14–FY2025-26](images/gf-revenue-vs-expenditure.png){width="80%" fig-align="center"}
 
+## Full report
+
+- [El Cerrito Finances, 2010–2026](finances-2010-2026.qmd) — A 14-page report and companion Excel workbook covering audits, budgets, pensions, pay and streets, with audited FY2026 results
+
 ## Pages
 
 - [Budget KPI Model](budget-kpi-model.qmd) — A three-indicator scorecard testing revenue sustainability, budget discipline, and real spending growth against thirteen years of audited data

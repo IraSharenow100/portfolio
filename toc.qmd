@@ -11,6 +11,7 @@ A complete map of every page on this site, grouped by section.
 ## Finance
 
 - [Overview](finance/index.qmd)
+- [El Cerrito Finances, 2010–2026](finance/finances-2010-2026.qmd)
 - [Budget KPI Model](finance/budget-kpi-model.qmd)
 - [Budget vs. Actual](finance/budget-actual.qmd)
 - [Credit Rating](finance/credit-rating.qmd)
